@@ -1,0 +1,5 @@
+{
+  "name": "Nebula AI - Interactive Particle System",
+  "description": "A high-performance 3D particle system powered by React Three Fiber. Control the physics, colors, and behavior using natural language commands processed by Google Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
